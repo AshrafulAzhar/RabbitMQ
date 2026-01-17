@@ -1,0 +1,275 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\RabbitMQ\\ImplementRabbitMQ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|d:\\rabbitmq\\implementrabbitmq\\implementrabbitmq.api\\services\\rabbitmqconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|solutionrelative:implementrabbitmq.api\\services\\rabbitmqconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|d:\\rabbitmq\\implementrabbitmq\\implementrabbitmq.api\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|solutionrelative:implementrabbitmq.api\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|d:\\rabbitmq\\implementrabbitmq\\implementrabbitmq.api\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|solutionrelative:implementrabbitmq.api\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|d:\\rabbitmq\\implementrabbitmq\\implementrabbitmq.api\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|solutionrelative:implementrabbitmq.api\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|d:\\rabbitmq\\implementrabbitmq\\implementrabbitmq.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|solutionrelative:implementrabbitmq.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|d:\\rabbitmq\\implementrabbitmq\\implementrabbitmq.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|solutionrelative:implementrabbitmq.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|d:\\rabbitmq\\implementrabbitmq\\implementrabbitmq.api\\services\\rabbitmqproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|solutionrelative:implementrabbitmq.api\\services\\rabbitmqproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|d:\\rabbitmq\\implementrabbitmq\\implementrabbitmq.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|solutionrelative:implementrabbitmq.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|d:\\rabbitmq\\implementrabbitmq\\implementrabbitmq.api\\abstractions\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|solutionrelative:implementrabbitmq.api\\abstractions\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|d:\\rabbitmq\\implementrabbitmq\\implementrabbitmq.api\\abstractions\\irabbitmqproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|solutionrelative:implementrabbitmq.api\\abstractions\\irabbitmqproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|d:\\rabbitmq\\implementrabbitmq\\implementrabbitmq.api\\settings\\rabbitmqsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|solutionrelative:implementrabbitmq.api\\settings\\rabbitmqsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|d:\\rabbitmq\\implementrabbitmq\\implementrabbitmq.api\\abstractions\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|solutionrelative:implementrabbitmq.api\\abstractions\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|d:\\rabbitmq\\implementrabbitmq\\implementrabbitmq.api\\dtos\\productsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|solutionrelative:implementrabbitmq.api\\dtos\\productsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|d:\\rabbitmq\\implementrabbitmq\\implementrabbitmq.api\\settings\\mongodbsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|solutionrelative:implementrabbitmq.api\\settings\\mongodbsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|d:\\rabbitmq\\implementrabbitmq\\implementrabbitmq.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E5A70B9-E821-410A-BE3D-B076579F68CD}|ImplementRabbitMQ.API\\ImplementRabbitMQ.API.csproj|solutionrelative:implementrabbitmq.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "ImplementRabbitMQ.API\\Services\\ProductService.cs",
+              "ToolTip": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Services\\ProductService.cs",
+              "RelativeToolTip": "ImplementRabbitMQ.API\\Services\\ProductService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAApwB4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T16:02:45.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Program.cs",
+              "RelativeDocumentMoniker": "ImplementRabbitMQ.API\\Program.cs",
+              "ToolTip": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Program.cs",
+              "RelativeToolTip": "ImplementRabbitMQ.API\\Program.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAtwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T12:17:28.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RabbitMQConsumer.cs",
+              "DocumentMoniker": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Services\\RabbitMQConsumer.cs",
+              "RelativeDocumentMoniker": "ImplementRabbitMQ.API\\Services\\RabbitMQConsumer.cs",
+              "ToolTip": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Services\\RabbitMQConsumer.cs",
+              "RelativeToolTip": "ImplementRabbitMQ.API\\Services\\RabbitMQConsumer.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAApwD4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T17:09:07.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\appsettings.json",
+              "RelativeDocumentMoniker": "ImplementRabbitMQ.API\\appsettings.json",
+              "ToolTip": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\appsettings.json",
+              "RelativeToolTip": "ImplementRabbitMQ.API\\appsettings.json",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-16T15:37:45.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ImplementRabbitMQ.API\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ImplementRabbitMQ.API\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAtwCQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T12:08:33.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RabbitMQProducer.cs",
+              "DocumentMoniker": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Services\\RabbitMQProducer.cs",
+              "RelativeDocumentMoniker": "ImplementRabbitMQ.API\\Services\\RabbitMQProducer.cs",
+              "ToolTip": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Services\\RabbitMQProducer.cs",
+              "RelativeToolTip": "ImplementRabbitMQ.API\\Services\\RabbitMQProducer.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAtwEsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T16:53:50.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "ImplementRabbitMQ.API\\Repositories\\ProductRepository.cs",
+              "ToolTip": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "ImplementRabbitMQ.API\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAtwCAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T12:17:09.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Products.cs",
+              "DocumentMoniker": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Models\\Products.cs",
+              "RelativeDocumentMoniker": "ImplementRabbitMQ.API\\Models\\Products.cs",
+              "ToolTip": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Models\\Products.cs",
+              "RelativeToolTip": "ImplementRabbitMQ.API\\Models\\Products.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T12:09:48.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IRabbitMQProducer.cs",
+              "DocumentMoniker": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Abstractions\\IRabbitMQProducer.cs",
+              "RelativeDocumentMoniker": "ImplementRabbitMQ.API\\Abstractions\\IRabbitMQProducer.cs",
+              "ToolTip": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Abstractions\\IRabbitMQProducer.cs",
+              "RelativeToolTip": "ImplementRabbitMQ.API\\Abstractions\\IRabbitMQProducer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T16:53:16.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Abstractions\\IProductService.cs",
+              "RelativeDocumentMoniker": "ImplementRabbitMQ.API\\Abstractions\\IProductService.cs",
+              "ToolTip": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Abstractions\\IProductService.cs",
+              "RelativeToolTip": "ImplementRabbitMQ.API\\Abstractions\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T15:59:53.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RabbitMQSettings.cs",
+              "DocumentMoniker": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Settings\\RabbitMQSettings.cs",
+              "RelativeDocumentMoniker": "ImplementRabbitMQ.API\\Settings\\RabbitMQSettings.cs",
+              "ToolTip": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Settings\\RabbitMQSettings.cs",
+              "RelativeToolTip": "ImplementRabbitMQ.API\\Settings\\RabbitMQSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T16:52:25.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductsDTO.cs",
+              "DocumentMoniker": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\DTOs\\ProductsDTO.cs",
+              "RelativeDocumentMoniker": "ImplementRabbitMQ.API\\DTOs\\ProductsDTO.cs",
+              "ToolTip": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\DTOs\\ProductsDTO.cs",
+              "RelativeToolTip": "ImplementRabbitMQ.API\\DTOs\\ProductsDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T16:01:00.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Abstractions\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "ImplementRabbitMQ.API\\Abstractions\\IProductRepository.cs",
+              "ToolTip": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Abstractions\\IProductRepository.cs",
+              "RelativeToolTip": "ImplementRabbitMQ.API\\Abstractions\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T12:15:49.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MongoDBSetting.cs",
+              "DocumentMoniker": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Settings\\MongoDBSetting.cs",
+              "RelativeDocumentMoniker": "ImplementRabbitMQ.API\\Settings\\MongoDBSetting.cs",
+              "ToolTip": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Settings\\MongoDBSetting.cs",
+              "RelativeToolTip": "ImplementRabbitMQ.API\\Settings\\MongoDBSetting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T15:36:05.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "ImplementRabbitMQ.API\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\RabbitMQ\\ImplementRabbitMQ\\ImplementRabbitMQ.API\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "ImplementRabbitMQ.API\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T16:19:31.808Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

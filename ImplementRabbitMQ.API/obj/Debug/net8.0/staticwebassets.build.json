@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "BmM7QzLDAgjG6/O8P6lj6u1t3VAhsWxohn9Vj+Lfhxk=",
+  "Source": "ImplementRabbitMQ.API",
+  "BasePath": "_content/ImplementRabbitMQ.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
